@@ -139,7 +139,7 @@ void parado(){
 /*
 
   Função para quando o robô quiser ir para frente
-  casso sentido for true vai para frente casso contrario para traz
+  caso o sentido seja true, vai para frente. caso contrario, para trás
 
 */
 
@@ -232,7 +232,7 @@ void diaP(boolean sentido){
 
 /*
 
-  Função para quando o robô quiser ir para frente ou para traz na diagonal Secundaria
+  Função para quando o robô quiser ir para frente ou para trás na diagonal Secundaria
   se sentido for true vai para frente na diagonal secundaria 
 
 */
